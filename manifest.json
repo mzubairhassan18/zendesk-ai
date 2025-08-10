@@ -1,0 +1,32 @@
+{
+  "name": "ZenYC Public API Mini",
+  "author": "ZenYC Team",
+  "version": "1.0",
+  "frameworkVersion": "2.0",
+  "location": {
+    "support": {
+      "ticket_sidebar": {
+        "url": "assets/index.html"
+      }
+    }
+  },
+  "defaultLocale": "en",
+  "parameters": [
+    {
+      "name": "tone",
+      "type": "select",
+      "default": "friendly",
+      "required": false,
+      "options": [
+        {
+          "name": "Friendly",
+          "value": "friendly"
+        },
+        {
+          "name": "Concise",
+          "value": "concise"
+        }
+      ]
+    }
+  ]
+}
